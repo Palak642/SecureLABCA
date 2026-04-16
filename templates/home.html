@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+{% block title %}Home - Secure Flask App{% endblock %}
+{% block content %}
+<div class="card p-4 text-center">
+        <i class="fa-solid fa-shield-halved fa-3x text-primary mb-3"></i>
+        <h1 class="mb-2">Welcome to the Secure Flask App</h1>
+        <p class="mb-4 text-muted">A demonstration of secure coding practices in Flask.<br>Register or login to explore features.</p>
+        <div class="d-grid gap-2 col-8 mx-auto">
+            <a href="{{ url_for('register') }}" class="btn btn-success"><i class="fa-solid fa-user-plus me-1"></i> Register</a>
+            <a href="{{ url_for('login') }}" class="btn btn-primary"><i class="fa-solid fa-right-to-bracket me-1"></i> Login</a>
+        </div>
+</div>
+{% endblock %}

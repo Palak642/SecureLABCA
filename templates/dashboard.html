@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+{% block title %}Dashboard{% endblock %}
+{% block content %}
+<div class="card p-4 text-center">
+    <i class="fa-solid fa-gauge fa-2x text-primary mb-2"></i>
+    <h2 class="mb-2">Welcome, {{ username|e }}!</h2>
+    <p class="mb-3 text-muted">This dashboard is protected and demonstrates secure coding features.</p>
+    <a href="{{ url_for('logout') }}" class="btn btn-outline-danger"><i class="fa-solid fa-right-from-bracket me-1"></i> Logout</a>
+</div>
+{% endblock %}
